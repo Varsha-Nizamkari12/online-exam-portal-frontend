@@ -1,0 +1,32 @@
+body{
+    background:#fce4ec;
+}
+
+.portal-card{
+    background:white;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+.portal-header{
+    background:#d63384;
+    color:white;
+    border-radius:10px;
+    padding:12px;
+    font-weight:bold;
+}
+
+.portal-btn{
+    background:#d63384;
+    color:white;
+    border:none;
+}
+
+.portal-btn:hover{
+    background:#bb2d73;
+}
+
+.portal-table thead{
+    background:#d63384;
+    color:white;
+}
